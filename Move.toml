@@ -1,0 +1,15 @@
+[package]
+name = "Simpledicerollgameon-chain"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "9c40eba90c3a82e288ce9cb7d0b6add409eaa84a15b8976f718a876c18f1bc9b"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
